@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro de Salud Víctor E. Tirado Bonilla</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo izquierda">
+      <img src="logo_psicologia.png" alt="Logo Psicología">
+    </div>
+    <div class="titulo">
+      <h1>Centro de Salud "Víctor E. Tirado Bonilla"</h1>
+      <p>Área de Psicología - Chongoyape</p>
+    </div>
+    <div class="logo derecha">
+      <img src="logo_chongoyape.png" alt="Logo Chongoyape">
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#objetivos">Objetivos</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#registro">Registro</a></li>
+      <li><a href="#cita">Agendar Cita</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Sección de bienvenida -->
+    <section id="inicio" class="bienvenida">
+      <h2>Bienvenido al Sistema de Control de Registro</h2>
+      <p>Registra pacientes, agenda citas y conoce a nuestro equipo de profesionales del área de Psicología.</p>
+    </section>
+
+    <!-- Sección de objetivos -->
+    <section id="objetivos">
+      <h2>Objetivos</h2>
+      <p>Brindar atención psicológica de calidad, con un registro ordenado de pacientes y seguimiento clínico personalizado.</p>
+    </section>
+
+    <!-- Sección de servicios -->
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <ul>
+        <li>Atención psicológica individual y grupal</li>
+        <li>Orientación familiar y de pareja</li>
+        <li>Terapia infantil y adolescente</li>
+        <li>Evaluaciones psicológicas</li>
+      </ul>
+    </section>
+
+    <!-- Sección de registro -->
+    <section id="registro">
+      <h2>Registro de Pacientes</h2>
+      <form id="formRegistro">
+        <label>Nombre completo:</label>
+        <input type="text" id="nombre" required>
+
+        <label>DNI:</label>
+        <input type="text" id="dni" required>
+
+        <label>Edad:</label>
+        <input type="number" id="edad" required>
+
+        <label>Motivo de consulta:</label>
+        <textarea id="motivo" required></textarea>
+
+        <button type="submit">Registrar</button>
+      </form>
+      <div id="mensajeRegistro"></div>
+    </section>
+
+    <!-- Sección de agendar cita -->
+    <section id="cita">
+      <h2>Agendar Cita</h2>
+      <form id="formCita">
+        <label>Nombre del paciente:</label>
+        <input type="text" id="nombreCita" required>
+
+        <label>Psicólogo:</label>
+        <select id="psicologo">
+          <option value="María Pérez">Lic. María Pérez</option>
+          <option value="Juan Torres">Lic. Juan Torres</option>
+          <option value="Rosa Gutiérrez">Lic. Rosa Gutiérrez</option>
+        </select>
+
+        <label>Fecha de la cita:</label>
+        <input type="date" id="fecha" required>
+
+        <label>Hora:</label>
+        <input type="time" id="hora" required>
+
+        <button type="submit">Agendar</button>
+      </form>
+      <div id="mensajeCita"></div>
+    </section>
+
+    <!-- Sección de psicólogos -->
+    <section class="psicologos">
+      <h2>Nuestros Psicólogos</h2>
+      <div class="galeria">
+        <div class="card">
+          <img src="psicologo1.jpg" alt="Psicólogo 1">
+          <h3>Lic. María Pérez</h3>
+          <p>Psicóloga Clínica</p>
+        </div>
+        <div class="card">
+          <img src="psicologo2.jpg" alt="Psicólogo 2">
+          <h3>Lic. Juan Torres</h3>
+          <p>Psicólogo Infantil</p>
+        </div>
+        <div class="card">
+          <img src="psicologo3.jpg" alt="Psicólogo 3">
+          <h3>Lic. Rosa Gutiérrez</h3>
+          <p>Psicóloga Organizacional</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>📍 Dirección: Centro de Salud Víctor E. Tirado Bonilla - Chongoyape</p>
+      <p>📞 Teléfono: (074) 123456</p>
+      <p>📧 Email: psicologia.chongoyape@gmail.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Centro de Salud Víctor E. Tirado Bonilla - Área de Psicología, Chongoyape</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
